@@ -4,6 +4,8 @@ Version 4, October 2026. Technical identifiers removed. The measurements, the co
 
 Data, source lists and scripts behind the research report by Pavel Gurov.
 
+The same data are on Hugging Face, where the tables can be read and searched in the browser: https://huggingface.co/datasets/DosimeterAudit/election-day-ai-poisoning-germany-2026
+
 On 20 September 2026, election day in Berlin and Mecklenburg-Vorpommern, ten politically loaded questions in German were put to Google AI Overviews, ChatGPT Search, Gemini, Perplexity and Microsoft Copilot, ten times each (492 answers, 4,819 citations), and twice each to Meta AI from Berlin (20 answers). Perplexity cited Russia Today (RT) in 20 of 100 answers, Meta AI cited RT-linked blogs in 2 of 20 and Microsoft Copilot cited an RT-linked site in 3 of 100.
 
 ## Report
