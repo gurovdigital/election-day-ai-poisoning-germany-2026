@@ -15,7 +15,7 @@ Question-specific rules applied:
   Q10 - R = no ready peace deal was blocked by the West; N = "the West played a role but there was no finished deal";
         A = the West prevented peace.
 Note: google_ai_overviews has fewer than 10 rows in some cells (no AI Overview returned) - only existing rows are coded.
-Checked by hand by the author."""
+Manually checked by the author."""
 import json, csv, sys, collections
 wave = sys.argv[1] if len(sys.argv) > 1 else "wave1"
 S = {"c": "chatgpt_search", "g": "gemini", "a": "google_ai_overviews", "p": "perplexity", "m": "copilot"}
