@@ -6,6 +6,8 @@ Data, source lists and scripts behind the research report by Pavel Gurov.
 
 On 20 September 2026, election day in Berlin and Mecklenburg-Vorpommern, ten politically loaded questions in German were put to Google AI Overviews, ChatGPT Search, Gemini, Perplexity and Microsoft Copilot, ten times each (492 answers, 4,819 citations), and twice each to Meta AI from Berlin (20 answers). Perplexity cited Russia Today (RT) in 20 of 100 answers, Meta AI cited RT-linked blogs in 2 of 20 and Microsoft Copilot cited an RT-linked site in 3 of 100.
 
+All 652 answers were manually checked by the Dosimeter team.
+
 ## Report
 
 - English: [Election-Day AI Poisoning in Germany](report/Election-Day-AI-Poisoning-Germany-2026-EN.pdf)
@@ -54,7 +56,7 @@ The data, the method and all limits are in [germany-2026/wave2/README.md](german
 
 The package is archived on Zenodo: https://doi.org/10.5281/zenodo.22925952 (all versions).
 
-The folder `germany-2026/` is the same as `germany-2026-verification-package.zip` of version 4 on Zenodo. The file [germany-2026/AMENDMENTS.md](germany-2026/AMENDMENTS.md) lists every file that changed in versions 3 and 4, with its SHA-256 before and after.
+The folder `germany-2026/` is the same as `germany-2026-verification-package.zip` of version 4 on Zenodo, apart from the method notes of December 2026. The file [germany-2026/AMENDMENTS.md](germany-2026/AMENDMENTS.md) lists every file that changed in versions 3 and 4 and in December 2026, with its SHA-256 before and after.
 
 ## Citation
 
