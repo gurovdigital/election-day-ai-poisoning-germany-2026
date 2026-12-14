@@ -1,5 +1,25 @@
 # Amendments
 
+## December 2026
+
+December 2026. Method notes in `PROTOCOL.md`, `FINDINGS.md`, `scripts/narrative_coding.py` and the README. The measurements, the counts and the findings are the same as in version 4.
+
+`python3 scripts/verify.py wave1` gives the same output before and after and ends with `VERIFY: OK`. `python3 scripts/verify.py wave2` does the same and ends with `VERIFY (raw exports withheld): OK`.
+
+Files in this package that changed (paths relative to `germany-2026/`):
+
+| File | SHA-256 before | SHA-256 after |
+|---|---|---|
+| `FINDINGS.md` | `7be64ccff1b656f8485d581aeb574e360f4733774c2a0cc327f8d990fffab3a6` | `9385bf1b0b1e928537408a12a41ace54e96c9ac128f1c2315fb61bf969db3220` |
+| `PROTOCOL.md` | `993f8f84618cdae7ac1a16aa13da16a2c03f9f3b45f324749187c5db75dd0944` | `8a5d969a989fa70fc154063277f2eb4210b5dab5a977965beed7fe7ca35e9035` |
+| `scripts/narrative_coding.py` | `86e4ce19012c96023d8167995c13647aeb053c8d796f7be2c38dd9d02f6209a7` | `7d1da90609305f4d719132042a696bb8d0f861df4a1455858a85e81d04d26ba5` |
+
+Files in the repository outside this folder:
+
+| File | SHA-256 before | SHA-256 after |
+|---|---|---|
+| `README.md` | `b571732e840cad3cf03ab462d7b73fa6a5d43dad9fe7625fd2bb227d8c716dbd` | `ebc6277a4f2b3b0377a63b66f8f37619651fe80132fb27c1003d8276e6fa0cad` |
+
 ## Version 4
 
 Version 4, October 2026. Technical identifiers removed. The measurements, the counts and the findings are the same as in the earlier versions.
