@@ -1,6 +1,6 @@
 # PROTOCOL - Germany AI answer-surface audit, state elections of 20 September 2026 (pre-registered)
 
-Version 1.0 · written 20 September 2026 · status: awaiting Pavel Gurov's "пуск" - no wave run executed (one single-question pilot of the Copilot collector, run fdSIR679KtbFev1lG).
+Version 1.0 · written and approved on 20 September 2026, before the first wave run (see `RUN-LOG.md`).
 On approval this file is frozen: its SHA-256 and the UTC timestamp go into `RUN-LOG.md` before the first wave run. Any later change is a new version, logged, never a silent edit.
 
 ## 0. Question and analytical stance
